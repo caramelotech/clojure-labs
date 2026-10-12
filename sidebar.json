@@ -1,9 +1,29 @@
 {
   "sections": [
-    { "label": "Visão geral", "slug": "." },
-    { "label": "Introdução ao Clojure", "directory": "introducao" },
-    { "label": "Coleções", "directory": "colecoes" },
-    { "label": "Refs, Átomos e Concorrência", "directory": "refs" },
-    { "label": "Testes", "directory": "tests" }
+    {
+      "label": "Visão geral",
+      "slug": "."
+    },
+    {
+      "label": "Introdução ao Clojure",
+      "directory": "introducao"
+    },
+    {
+      "label": "Coleções",
+      "directory": "colecoes"
+    },
+    {
+      "label": "Refs, Átomos e Concorrência",
+      "directory": "refs"
+    },
+    {
+      "label": "Testes",
+      "directory": "tests"
+    },
+    {
+      "label": "Prática",
+      "directory": "pratica"
+    }
   ]
 }
+

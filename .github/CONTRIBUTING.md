@@ -6,8 +6,8 @@ Obrigado por querer contribuir com o Clojure Labs!
 
 - Melhorias e correções nas anotações (`notes/`)
 - Novos exemplos práticos no projeto Leiningen em `examples/`
-- Exercícios adicionais em `examples/exercises.md`
-- Projetos práticos em `examples/projects.md`
+- Exercícios adicionais em `notes/pratica/01-exercicios.md`
+- Projetos práticos em `notes/pratica/02-projetos.md`
 
 Melhorias no **site** (visual, navegação, deploy) são feitas no repositório hub [labs](https://github.com/caramelotech/labs).
 
@@ -56,13 +56,13 @@ As notas são **Markdown puro, sem frontmatter**:
 - Teste o código no REPL antes de abrir o PR
 - Inclua a saída esperada em comentários `;;`
 
-### Exercícios (`examples/exercises.md`)
+### Exercícios (`notes/pratica/01-exercicios.md`)
 
 - Descreva claramente o objetivo
 - Indique o nível de dificuldade (iniciante / intermediário / avançado)
 - Inclua critérios de sucesso em formato de checklist
 
-### Projetos (`examples/projects.md`)
+### Projetos (`notes/pratica/02-projetos.md`)
 
 - Descreva o objetivo e o contexto
 - Liste os requisitos em formato de checklist
