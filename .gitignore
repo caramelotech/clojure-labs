@@ -45,10 +45,9 @@ target/
 # Mercurial
 .hgignore
 
-# Claude Code
+# Claude & AI
 .claude/
-
-# Shell crash dumps
+.codex/
 bash.exe.stackdump
 
 # Personal
