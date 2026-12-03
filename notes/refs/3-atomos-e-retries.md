@@ -165,5 +165,4 @@ O `swap!` aplica uma função ao valor atual de um atom e atualiza-o com o resul
 
 Clojure oferece diversas ferramentas para trabalhar com filas, controle de fluxo e concorrência de forma segura e expressiva. Evitar símbolos globais mutáveis e usar `atom` e `swap!` são práticas essenciais para garantir consistência e segurança em ambientes concorrentes.
 
-Apesar da abordagem mais comum de Clojure ser o sistema de retry de transações com átomos, a linguagem disponibiliza uma forma de trabalhar com locking também como o uso de travas de monitoramento com https://clojuredocs.org/clojure.core/locking
-
+Apesar da abordagem mais comum de Clojure ser o sistema de retry de transações com átomos, a linguagem disponibiliza uma forma de trabalhar com locking também como o uso de travas de monitoramento com <https://clojuredocs.org/clojure.core/locking>

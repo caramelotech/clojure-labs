@@ -1,7 +1,5 @@
 # Atalhos do IntelliJ para Clojure e REPL
 
-# Atalhos do IntelliJ para Clojure e REPL
-
 Esses são alguns atalhos úteis para trabalhar com Clojure e REPL no IntelliJ IDEA.
 
 | Ação                              | Atalho (Windows/Linux)   | Atalho (Mac)               |

@@ -1,7 +1,5 @@
 # Threading Macro
 
-# Threading Macro
-
 Em Clojure, `->` e `->>` são macros de encadeamento (threading macros) que facilitam a leitura e a escrita de código ao aplicar uma série de funções a um valor inicial. A diferença entre elas está na posição em que o valor inicial é inserido nas chamadas de função subsequentes.
 
 ## `->` (Thread-First Macro)

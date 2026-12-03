@@ -60,4 +60,3 @@ Você pode usar a função `recur` dentro de um `loop` para criar recursões efi
 ```
 
 [Voltar para a secao](/labs/clojure/colecoes/)
-

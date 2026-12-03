@@ -1,5 +1,3 @@
-# Mapas e Banco em Memoria
-
 # 🗺️ Mapas e Banco em Memória
 
 ## 🏦 Simular um banco de dados em memória
@@ -125,4 +123,3 @@ Usando `group-by` + funções auxiliares para calcular o total de cada pedido:
 ```
 
 [Voltar para a secao](/labs/clojure/colecoes/)
-

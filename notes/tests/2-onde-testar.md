@@ -29,7 +29,7 @@ O teste unitário cobre business logic, controllers e adapters, sempre isolando 
 
 Um jeito comum de organizar um serviço Clojure nesse estilo:
 
-```
+```text
 src/service_name/
   adapters/
   controllers/
@@ -62,13 +62,13 @@ Um dos ganhos de modelar sua lógica com funções puras e imutabilidade é que 
 
 Isso muda a forma de modelar uma operação. Em vez de pensar nela como algo que só produz um efeito e não devolve nada:
 
-```
+```text
 f(mensagem) -> void
 ```
 
 Você modela como uma transformação de estado, que recebe o mundo atual e devolve um novo mundo:
 
-```
+```text
 f(mensagem, mundo) -> novo-mundo
 ```
 

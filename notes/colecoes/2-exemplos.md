@@ -1,7 +1,5 @@
 # Hands On
 
-# Hands On
-
 ## Map
 
 A função map em Clojure aplica uma função a cada elemento de uma coleção, retornando uma nova coleção com os resultados.
@@ -35,4 +33,3 @@ No mesmo arquivo temos a função meu-mapa-otimizado utilizando a função `recu
 ```
 
 A recursão em cauda é uma técnica onde a chamada recursiva é a última operação em uma função, permitindo que a linguagem reutilize o mesmo frame de pilha para cada chamada recursiva, ou seja, a pilha de chamadas não cresce. Isso evita o estouro de pilha (stack overflow) em sequências muito longas, que é um problema comum quando a recursão não é otimizada. Sem `recur`, cada chamada recursiva adiciona um novo frame à pilha de chamadas, o que pode levar ao estouro de pilha se a sequência for muito longa.
-

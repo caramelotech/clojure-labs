@@ -58,4 +58,3 @@ Ideal para loops simples baseados em contagem.
 Clojure oferece diversas ferramentas para trabalhar com filas, controle de fluxo e concorrência de forma segura e expressiva. Evitar símbolos globais mutáveis e usar `atom` e `swap!` são práticas essenciais para garantir consistência e segurança em ambientes concorrentes.
 
 Ferramentas como `mapv`, `partial`, `doseq` e `dotimes` ajudam a escrever código mais legível, funcional e conciso.
-

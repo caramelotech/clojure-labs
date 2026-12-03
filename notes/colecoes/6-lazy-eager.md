@@ -1,5 +1,3 @@
-# Lazy vs Eager
-
 # 😴 Lazy vs Eager
 
 ## 🔍 `keep` vs `filter`
@@ -147,14 +145,13 @@ Em Clojure, listas literais são criadas com `'(...)` ou `list`. Diferente de ve
 
 Diferenças práticas em relação a vetores:
 
-| Característica       | Vetor `[...]`      | Lista `'(...)`     |
-| -------------------- | ------------------ | ------------------ |
-| Acesso por índice    | O(1)               | O(n)               |
-| `conj` adiciona em   | No final           | No início          |
-| Chunking com `map`   | Sim (blocos de 32) | Não (100% lazy)    |
-| Uso idiomático       | Coleção de dados   | Expressões de código |
+| Característica     | Vetor `[...]`      | Lista `'(...)`       |
+| ------------------ | ------------------ | -------------------- |
+| Acesso por índice  | O(1)               | O(n)                 |
+| `conj` adiciona em | No final           | No início            |
+| Chunking com `map` | Sim (blocos de 32) | Não (100% lazy)      |
+| Uso idiomático     | Coleção de dados   | Expressões de código |
 
 A principal razão para preferir vetores na maioria dos casos é o acesso O(1) e a compatibilidade com `get`/`nth`. Listas são úteis quando você quer garantia de laziness total.
 
 [Voltar para a secao](/labs/clojure/colecoes/)
-

@@ -1,5 +1,3 @@
-# Filas, Concorrencia e Threads em Clojure
-
 # ⏳ Filas, Concorrência e Threads em Clojure
 
 Este capítulo complementa o uso de `clojure.lang.PersistentQueue` e aborda conceitos de concorrência, controle de fluxo, tratamento de erros e interoperação com Java para trabalhar com `Thread`.
@@ -99,4 +97,3 @@ Por isso, Clojure favorece o uso de:
 - `ref` + `dosync` (transações coordenadas)
 - `agent` (atualização assíncrona)
 - `future`, `promise`, `core.async`, entre outras
-

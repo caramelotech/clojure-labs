@@ -4,7 +4,7 @@
 
 A complexidade ciclomática é uma métrica usada em engenharia de software para medir a complexidade de um programa. Ela é calculada com base no grafo de controle de fluxo do programa, onde os nós representam blocos de código e as arestas representam os caminhos possíveis entre esses blocos. A fórmula básica para calcular a complexidade ciclomática é:
 
-```
+```text
 M = E - N + 2P
 ```
 

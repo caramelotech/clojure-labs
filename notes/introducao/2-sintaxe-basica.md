@@ -1,5 +1,3 @@
-# Sintaxe Basica
-
 # Sintaxe Básica
 
 ## Sintaxe e Criação de Funções em Clojure
@@ -190,4 +188,3 @@ Declarativo:
 ```
 
 No exemplo acima, `desconto` é um nome mais declarativo e apropriado para programação funcional, pois descreve o que a função representa, não como ela faz isso.
-

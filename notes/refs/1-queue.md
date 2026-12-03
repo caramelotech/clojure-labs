@@ -79,4 +79,3 @@ Assim como vetores, podemos usar `conj` para adicionar elementos **ao final** da
 
 - `PersistentQueue` não é tão conhecido quanto outras coleções básicas, mas é ideal quando você precisa de um comportamento FIFO verdadeiro.
 - Como todas as estruturas em Clojure, ele é **imutável** - cada operação retorna uma nova fila.
-

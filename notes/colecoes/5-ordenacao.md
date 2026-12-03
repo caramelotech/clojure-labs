@@ -1,5 +1,3 @@
-# Ordenacao e Acesso a Elementos
-
 # 🔢 Ordenação e Acesso a Elementos
 
 Os exemplos desta seção usam o resumo de pedidos por usuário gerado com `group-by` e `map` (veja [Mapas e Banco em Memória](./4-mapas.md)).
@@ -140,4 +138,3 @@ Para verificar existência de forma mais idiomática:
 ```
 
 [Voltar para a secao](/labs/clojure/colecoes/)
-

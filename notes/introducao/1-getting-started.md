@@ -1,7 +1,5 @@
 # Configurando o ambiente
 
-# Configurando o ambiente
-
 ## Clojure
 
 Clojure é uma linguagem de programação funcional moderna, dinâmica e de propósito geral. Criada por Rich Hickey e lançada em 2007, Clojure é conhecida por sua simplicidade, imutabilidade e foco em programação funcional.
@@ -26,14 +24,17 @@ Algumas características importantes:
 Leiningen é uma ferramenta para gerenciamento de projetos Clojure, útil para automatizar tarefas.
 
 - **Instalação no Linux/macOS:**
+
   ```sh
   curl -O https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
   chmod +x lein
   sudo mv lein /usr/local/bin/
   lein
   ```
+
 - **Windows:** Baixe de [https://github.com/technomancy/leiningen/releases](https://github.com/technomancy/leiningen/releases).
 - **Verifique a instalação:**
+
   ```sh
   lein version
   ```
@@ -43,14 +44,19 @@ Leiningen é uma ferramenta para gerenciamento de projetos Clojure, útil para a
 O REPL (**Read-Eval-Print Loop**) é um ambiente interativo para executar código Clojure em tempo real. Ele é essencial para testar funções rapidamente e desenvolver de forma interativa.
 
 - **Executando o REPL com Leiningen:**
+
   ```sh
   lein repl
   ```
+
 - **Executando o REPL com Clojure CLI:**
+
   ```sh
   clojure
   ```
+
 - **Testando comandos no REPL:**
+
   ```clojure
   (+ 1 2 3)  ; Retorna 6
   ```
@@ -63,4 +69,3 @@ Embora seja possível programar Clojure apenas com um terminal e um editor de te
 - Emacs + CIDER
 - IntelliJ IDEA + Cursive
 - Neovim + Conjure
-
