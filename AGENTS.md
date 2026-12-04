@@ -51,6 +51,13 @@ Conteúdo aqui...
 - Imagens ficam junto das notas e são referenciadas com caminho relativo em sintaxe Markdown: `![descrição](./assets/img.png)` - nunca `<img>` HTML nem caminho absoluto
 - Links para outras notas do site: caminho completo `/labs/clojure/<secao>/<nota>/`
 
+## Lint do Markdown
+
+- Regras em `.markdownlint-cli2.jsonc` (padrão do markdownlint, sem limite de tamanho de linha); valem para `notes/**/*.md`, `README.md` e `AGENTS.md`
+- Depois de criar ou editar notas, rode `npx --yes markdownlint-cli2 --fix` e depois `npx --yes markdownlint-cli2`, que deve terminar sem erros
+- Erros sem correção automática (ex: MD025, mais de um `# H1`) são corrigidos à mão
+- O workflow `lint-markdown.yml` roda o mesmo lint em push na `main` e em pull requests
+
 ## Publicação
 
 - Push em `main` alterando `notes/` ou `sidebar.json` dispara o workflow `notify-hub.yml`, que aciona o rebuild do site no hub

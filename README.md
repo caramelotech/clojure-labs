@@ -57,3 +57,14 @@ As notas em `notes/` são Markdown puro, sem frontmatter:
 - Links internos publicados no hub usam o caminho completo: `/labs/clojure/<secao>/<arquivo-com-prefixo>/`
 
 Ao criar uma nova subpasta de tema, adicione a seção correspondente em `sidebar.json`.
+
+### Lint do Markdown
+
+As notas, o `README.md` e o `AGENTS.md` são validados com [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2), com as regras em `.markdownlint-cli2.jsonc`. O workflow `lint-markdown.yml` roda o lint em push na `main` e em pull requests. Para rodar localmente (precisa de Node.js, sem instalar nada no repositório):
+
+```bash
+npx --yes markdownlint-cli2          # aponta os erros
+npx --yes markdownlint-cli2 --fix    # corrige o que for automático
+```
+
+Alguns erros, como mais de um `# H1` no mesmo arquivo (MD025), não têm correção automática e precisam ser ajustados à mão.
