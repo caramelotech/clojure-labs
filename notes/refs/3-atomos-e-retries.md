@@ -1,7 +1,5 @@
 # Atomos, swap! e retries
 
-# ⏳ Filas, Concorrência e Threads em Clojure
-
 Este capítulo complementa o uso de `clojure.lang.PersistentQueue` e aborda conceitos de concorrência, controle de fluxo, tratamento de erros e interoperação com Java para trabalhar com `Thread`.
 
 ## 🚦 Implementar um limite à fila usando `if`
